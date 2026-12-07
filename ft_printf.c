@@ -6,7 +6,7 @@
 /*   By: enviale <enviale@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 15:09:04 by enviale           #+#    #+#             */
-/*   Updated: 2026/11/17 11:26:49 by enviale          ###   ########.fr       */
+/*   Updated: 2026/12/07 13:06:04 by enviale          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,4 +63,3 @@ int	ft_printf(const char *base, ...)
 	va_end(ap);
 	return (count);
 }
-
